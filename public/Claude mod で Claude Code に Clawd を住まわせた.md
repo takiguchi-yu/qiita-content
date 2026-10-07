@@ -3,13 +3,15 @@ title: Claude mod で Claude Code に Clawd を住まわせた
 tags:
   - ClaudeCode
   - TypeScript
-  - claude
+  - Claude
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-10-07T20:54:45+09:00'
+id: f634c112377c492c9bce
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Claude Code の mod（関数フックのプラグイン）を使って、作業中のプロンプトの上で Clawd がうろうろする mod「clawd-wander」を作った。
