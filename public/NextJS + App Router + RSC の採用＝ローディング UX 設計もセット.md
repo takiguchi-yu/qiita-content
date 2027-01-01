@@ -8,6 +8,8 @@ id: 1012670ec8c514c69fc5
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 # NextJSのページ遷移UX問題と解決策

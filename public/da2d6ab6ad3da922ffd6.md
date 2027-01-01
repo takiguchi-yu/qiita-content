@@ -9,6 +9,8 @@ id: da2d6ab6ad3da922ffd6
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 AWS SAM CLI を使ってローカルだけで開発したいことがある。ただ、これをやろうとするとソースコードを変更する度に `sam build` を実行する必要があるため、面倒臭い。

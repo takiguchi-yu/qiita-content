@@ -8,6 +8,8 @@ id: 85f9e55006d200c868ea
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 普段は VSCode を使うけど、操作感は vim にしたいときは以下の vim プラグインを入れてみる。

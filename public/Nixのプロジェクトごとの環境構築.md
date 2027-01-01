@@ -9,6 +9,8 @@ id: 6829626808a4293373b0
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 初期セットアップは[HomebrewからNixに移行した](https://qiita.com/takiguchi-yu/items/82c554054575c3289004)で完了している前提で、プロジェクトごとの環境構築方法を紹介します。

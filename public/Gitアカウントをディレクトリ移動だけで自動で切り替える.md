@@ -9,6 +9,8 @@ id: 6f5bf37374d8516721ed
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ## やったこと
